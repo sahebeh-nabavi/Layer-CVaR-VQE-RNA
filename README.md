@@ -31,13 +31,13 @@ The evaluated optimizers include:
 ├── results/                   # Generated figures and summary CSV files
 └── README.md
 
-Prerequisites:
+## Prerequisites:
 To run this code, you will need:
 -MATLAB (R2023a or later is recommended)
 -MATLAB Quantum Computing Toolbox
 -Optimization Toolbox (for particleswarm, ga, patternsearch, simulannealbnd, surrogateopt, fmincon)
 
-How to Run:
+## How to Run:
 Clone this repository to your local machine:
 bash:
 git clone https://github.com/YourUsername/Layer-CVaR-VQE-RNA.git
